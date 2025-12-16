@@ -1,0 +1,80 @@
+/* PARTIE EPREUVE FINALE */
+
+/*Font*/
+
+h1.DynaPuff{
+    font-size: 3vw;
+}
+
+h1.DynaPuff, h2.DynaPuff, h3.DynaPuff{
+    font-family: "DynaPuff", serif;
+}
+
+li.Montserrat, figcaption.recette__figcaption{
+    font-family: "Montserrat";
+}
+
+ol{
+    list-style-type: none;
+    padding: 0;
+}
+
+.recette{
+    display: flex;
+    flex: wrap;
+}
+
+#recette{
+    padding: 4.5rem 3rem;
+}
+
+.recette__div{
+    max-width: 33%;
+}
+
+#recette article{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* img */
+
+.recette__figcaption{
+    text-align: center;
+    background-color: #00000033;
+    font-style: italic;
+    font-weight: 700;
+}
+
+.recette__image{
+    min-width: 33%;
+    max-width: 33%;
+    margin-top: 21.912px;
+}
+
+article.recette:nth-of-type(1) > .recette__image{
+    order: -1;
+    transform: rotate(-5deg);
+    transition: transform 0.5s ease;
+}
+
+article.recette:nth-of-type(1) > .recette__image:hover{
+    transform: rotate(0deg);
+    transition: transform 0.5s ease;
+}
+
+article.recette:nth-of-type(2) > .recette__image{
+    transform: rotate(5deg);
+    transition: transform 0.5s ease;
+}
+
+article.recette:nth-of-type(2) > .recette__image:hover{
+    transform: rotate(0deg);
+    transition: transform 0.5s ease;
+}
+
+figure.recette__figure{
+    border: 2px solid paleturquoise;
+    padding: 10px;
+    border-radius: 20px;
+}

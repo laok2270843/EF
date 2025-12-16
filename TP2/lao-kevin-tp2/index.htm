@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TP2</title>
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/menu.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/recette.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Oxanium:wght@200..800&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oxanium:wght@200..800&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <!-- //////////////////////////////////////////////////////  hero/accueil (div 1) -->
+    <div class="hero">
+      <header class="entete">
+        <div>
+          <h1 class="title">Limbus Company</h1>
+          <div class="hero-first">
+            <div class="hero-top-text">
+              <p>
+                Limbus Company est un jeu de rôle stratégique au tour par tour
+                développé par Project Moon. Ce studio indépendant sud-coréen a
+                créé de nombreux jeux fascinants tels que "Lobotomy Corporation"
+                et "Library of Ruina".
+              </p>
+              <p>
+                Limbus Company est un jeu stratégique qui demande réflexion,
+                planification et adaptation à chaque situation. Le joueur doit
+                analyser les mécaniques de jeu et exploiter intelligemment les
+                capacités uniques de chaque personnage pour progresser
+                efficacement. Le jeu propose également une narration riche et
+                profonde, inspirée de thèmes humains et psychologiques, offrant
+                une expérience immersive où chaque décision a un impact. Cette
+                combinaison de stratégie et de récit rend chaque partie unique
+                et stimulante.
+              </p>
+            </div>
+            <div class="hero-logo">
+              <img src="images/logo.webp" alt="" />
+            </div>
+          </div>
+        </div>
+        <a href="#inscription">Inscription</a>
+        <label class="navigation__bouton" for="chk-burger">
+          <img
+            src="https://s2.svgbox.net/hero-solid.svg?ic=menu&color=fff"
+            width="32"
+            height="32"
+        /></label>
+        <input type="checkbox" name="" id="chk-burger" />
+        <nav class="navigation">
+          <a href="#articles">Articles</a>
+          <a href="#inscription">Inscription</a>
+          <a href="#recette">Recettes</a>
+          <a href="#tableau">Tableau</a>
+          <a href="#galerie">Galerie</a>
+          <a href="#video">Vidéo</a>
+        </nav>
+
+        <div class="hero-bottom-text">
+          <p>Techniques d’intégration multimédia</p>
+          <p>Collège de Maisonneuve</p>
+          <p>Lao Kevin - 1W1 – Mise en page Web</p>
+          <p>Automne 2025</p>
+          <p></p>
+        </div>
+      </header>
+    </div>
+    <!-- //////////////////////////////////////////////////////  Articles (div2) -->
+    <div>
+      <section id="articles" class="centre">
+        <h1>Articles</h1>
+        <article class="article">
+          <div class="article__div">
+            <h2>Project Moon</h2>
+            <p>
+              Project Moon est un studio de développement de jeux vidéo
+              indépendant sud-coréen basé à Suwon, en Corée du Sud, et fondé et
+              dirigé par Kim Ji-hoon. Le studio a été créé le 18 novembre 2016,
+              alors que Kim Ji-hoon était en quatrième année d'université.
+              L'entreprise a débuté avec seulement 7 employés et compte
+              aujourd'hui 45 personnes au sein du studio de développement et 7
+              employés dans son restaurant HamHamPangPang.
+            </p>
+          </div>
+          <figure class="article__figure">
+            <img src="images/project moon.webp" alt="" />
+          </figure>
+        </article>
+        <article class="article2">
+          <div class="article">
+            <h2>Lobotomy Corporation</h2>
+            <p>
+              Un jeu de simulation de gestion de monstres de type roguelite,
+              inspiré par des œuvres comme la Fondation SCP, Cabin in the Woods
+              et Warehouse 13. Donnez des ordres à vos employés pour travailler
+              avec les créatures et observez le déroulement des événements ;
+              exploitez davantage d'énergie et agrandissez vos installations.
+            </p>
+          </div>
+          <figure>
+            <img src="images/lob.png" alt="" />
+          </figure>
+        </article>
+        <article class="article3">
+          <div class="article">
+            <h2>Library of Ruina</h2>
+            <p>
+              « Puissiez-vous trouver votre livre en ce lieu. » Un combat éclate
+              entre les visiteurs et les bibliothécaires, digne d'une scène de
+              théâtre. Les visiteurs vaincus se transforment en livres, et la
+              Bibliothèque s'agrandit. Et finalement, vous mettrez la main sur…
+              le livre unique et parfait.
+            </p>
+          </div>
+          <figure>
+            <img src="images/LOR.webp" alt="" />
+          </figure>
+        </article>
+      </section>
+    </div>
+
+    <!-- //////////////////////////////////////////////////////  inscription (div 3) -->
+    <div>
+      <section id="inscription" class="deux centre">
+        <h1>Inscription</h1>
+
+        <form>
+          <div>
+            <label for="nom">Nom</label><br />
+            <input
+              type="text"
+              id="nom"
+              name="nom"
+              placeholder="Entrez votre Nom"
+            />
+          </div>
+
+          <br />
+
+          <div>
+            <label for="prenom">Prénom</label><br />
+            <input
+              type="text"
+              id="prenom"
+              name="prenom"
+              placeholder="Entrez votre Prénom"
+            />
+          </div>
+
+          <br />
+
+          <div>
+            <label for="courriel">Courriel</label><br />
+            <input
+              type="email"
+              id="courriel"
+              name="courriel"
+              placeholder="Entrez votre Courriel"
+            />
+          </div>
+
+          <br />
+
+          <fieldset>
+            <legend>Sélectionner le type de forfait</legend>
+
+            <label>
+              <input type="radio" name="forfait" value="1" />
+              Forfait 1
+            </label>
+            <br />
+
+            <label>
+              <input type="radio" name="forfait" value="2" />
+              Forfait 2
+            </label>
+            <br />
+
+            <label>
+              <input type="radio" name="forfait" value="3" />
+              Forfait 3
+            </label>
+          </fieldset>
+
+          <br />
+
+          <button type="submit">Valider</button>
+        </form>
+
+        <br />
+      </section>
+    </div>
+
+    <!-- //////////////////////////////////////////////////////  Tableau (div 4) -->
+    <div>
+      <section id="tableau" class="trois centre">
+        <h1>Tableau</h1>
+
+        <table>
+          <caption>
+            Informations générales des Sinners
+          </caption>
+
+          <thead>
+            <tr>
+              <th># Sinner</th>
+              <th>Nom</th>
+              <th>Date de naissance</th>
+              <th>Taille</th>
+              <th>Nationalité</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>#1</td>
+              <td>Yi Sang</td>
+              <td>1 Janvier</td>
+              <td>175cm</td>
+              <td>Coréen</td>
+            </tr>
+            <tr>
+              <td>#2</td>
+              <td>Faust</td>
+              <td>2 Février</td>
+              <td>174cm</td>
+              <td>Allemande</td>
+            </tr>
+            <tr>
+              <td>#3</td>
+              <td>Don Quixote</td>
+              <td>3 Mars</td>
+              <td>158cm</td>
+              <td>Espagnole</td>
+            </tr>
+            <tr>
+              <td>#4</td>
+              <td>Ryōshū</td>
+              <td>4 Avril</td>
+              <td>172cm</td>
+              <td>Japonnaise</td>
+            </tr>
+            <tr>
+              <td>#5</td>
+              <td>Meursault</td>
+              <td>5 Mai</td>
+              <td>188cm</td>
+              <td>Français</td>
+            </tr>
+            <tr>
+              <td>#6</td>
+              <td>Hong Lu</td>
+              <td>6 Juin</td>
+              <td>178cm</td>
+              <td>Chinois</td>
+            </tr>
+            <tr>
+              <td>#7</td>
+              <td>Heathcliff</td>
+              <td>7 Juillet</td>
+              <td>180cm</td>
+              <td>Britannique</td>
+            </tr>
+            <tr>
+              <td>#8</td>
+              <td>Ishmael</td>
+              <td>8 Août</td>
+              <td>171cm</td>
+              <td>Américaine</td>
+            </tr>
+            <tr>
+              <td>#9</td>
+              <td>Rodion</td>
+              <td>9 Septembre</td>
+              <td>183cm</td>
+              <td>Russe</td>
+            </tr>
+            <tr>
+              <td>#10</td>
+              <td>Emil Sinclair</td>
+              <td>11 Novembre</td>
+              <td>163cm</td>
+              <td>Allemand</td>
+            </tr>
+            <tr>
+              <td>#11</td>
+              <td>Outis</td>
+              <td>12 Décembre</td>
+              <td>175cm</td>
+              <td>Grecque</td>
+            </tr>
+            <tr>
+              <td>#12</td>
+              <td>Gregor</td>
+              <td>N/A</td>
+              <td>167cm</td>
+              <td>Allemand</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+    <!-- //////////////////////////////////////////////////////  PARTIE EXAMEN EPREUVE FINALE -->
+
+    <div class="global">
+  <section class="centre" id="recette">
+    <h1 class="DynaPuff">Recettes indiennes</h1>
+    <article class="recette">
+      <div class="recette__div">
+        <h2 class="DynaPuff">Ingrédients</h2>
+        <ol>
+          <li class="Montserrat">500 g d'épinards frais (ou 300 g d'épinards surgelés)</li>
+          <li class="Montserrat">1 oignon moyen émincé</li>
+          <li class="Montserrat">2 gousses d'ail hachées</li>
+          <li class="Montserrat">1 petit morceau de gingembre (1 c. à café râpé)</li>
+          <li class="Montserrat">2 c. à soupe d'huile (ou ghee)</li>
+          <li class="Montserrat">
+            1 tomate coupée en dés (ou 3 c. à soupe de tomates concassées)
+          </li>
+          <li class="Montserrat">1 c. à café de curry en poudre</li>
+          <li class="Montserrat">½ c. à café de curcuma</li>
+          <li class="Montserrat">½ c. à café de cumin moulu</li>
+          <li class="Montserrat">½ c. à café de coriandre moulue</li>
+          <li class="Montserrat">Une pincée de piment (facultatif)</li>
+          <li class="Montserrat">100 ml de lait de coco ou 2 c. à soupe de crème</li>
+          <li class="Montserrat">Sel, poivre</li>
+          <li class="Montserrat">Un peu de jus de citron (optionnel)</li>
+        </ol>
+      </div>
+      <div class="recette__div">
+        <h2 class="DynaPuff">Préparation</h2>
+        <ol>
+          <li class="Montserrat">
+            <strong>Préparer les épinards</strong> - Rince les épinards, enlève
+            les grosses tiges et hache-les légèrement. Si tu utilises des
+            épinards surgelés, fais-les simplement décongeler.
+          </li>
+          <li class="Montserrat">
+            <strong>Faire revenir la base aromatique</strong> - Dans une poêle,
+            chauffe l'huile. Ajoute l'oignon et fais-le revenir jusqu'à ce qu'il
+            soit doré. Incorpore l'ail et le gingembre, cuis 1 minute.
+          </li>
+          <li class="Montserrat">
+            <strong>Ajouter les épices</strong> Ajoute le curry, le curcuma, le
+            cumin, la coriandre et le piment. Fais griller les épices 30
+            secondes pour libérer les arômes.
+          </li>
+          <li class="Montserrat">
+            <strong>Ajouter tomates et épinards</strong> - Mets les tomates et
+            cuis 2 minutes. Ajoute les épinards, mélange et laisse cuire 5
+            minutes.
+          </li>
+          <li class="Montserrat">
+            <strong>Crémer le curry</strong> - Verse le lait de coco ou la
+            crème. Laisse réduire à feu doux 3 à 5 minutes. Ajuste le sel, le
+            poivre et ajoute un filet de jus de citron si tu veux un goût plus
+            frais.
+          </li>
+        </ol>
+      </div>
+      <div class="recette__image">
+        <figure class="recette__figure">
+          <img src="images/epinards-indien.webp" alt="" class="recette__img" />
+          <figcaption class="recette__figcaption">
+            Épinards à l'indienne
+          </figcaption>
+        </figure>
+      </div>
+    </article>
+    <article class="recette">
+      <div class="recette__div">
+        <h2 class="DynaPuff">Ingrédients</h2>
+        <h3 class="DynaPuff">Base aux épinards</h3>
+        <ol>
+          <li class="Montserrat">500 g d'épinards frais (ou 300 g surgelés)</li>
+          <li class="Montserrat">1 oignon moyen, haché finement</li>
+          <li class="Montserrat">2 gousses d'ail, hachées</li>
+          <li class="Montserrat">1 c. à café de gingembre frais râpé</li>
+          <li class="Montserrat">2 c. à soupe d'huile ou de ghee</li>
+          <li class="Montserrat">1 tomate moyenne (ou 3 c. à soupe de tomates concassées)</li>
+          <li class="Montserrat">1 c. à café de cumin moulu</li>
+          <li class="Montserrat">1 c. à café de coriandre moulue</li>
+          <li class="Montserrat">½ c. à café de curcuma</li>
+          <li class="Montserrat">1 c. à café de garam masala</li>
+          <li class="Montserrat">½ c. à café de piment (facultatif)</li>
+          <li class="Montserrat">Sel au goût</li>
+        </ol>
+        <h3 class="DynaPuff">Fromage</h3>
+        <ol>
+          <li class="Montserrat">200 à 250 g de paneer (ou halloumi doux en remplacement)</li>
+          <li class="Montserrat">
+            2 à 3 c. à soupe de crème (ou lait de coco pour version sans
+            produits laitiers)
+          </li>
+        </ol>
+      </div>
+      <div class="recette__div">
+        <h2 class="DynaPuff">Préparation</h2>
+        <ol>
+          <li class="Montserrat">Blanchir les épinards (clé pour la couleur)</li>
+          <li class="Montserrat">Porte une casserole d'eau à ébullition.</li>
+          <li class="Montserrat">Ajoute les épinards 30 à 45 secondes.</li>
+          <li class="Montserrat">Égoutte-les et plonge-les immédiatement dans de l'eau froide.</li>
+          <li class="Montserrat">Mixe-les pour obtenir une purée lisse.</li>
+          <li class="Montserrat">Préparer le paneer</li>
+          <li class="Montserrat">Coupe le paneer en cubes.</li>
+          <li class="Montserrat">
+            Optionnel mais traditionnel : fais-les dorer légèrement dans un peu
+            d'huile. Réserve.
+          </li>
+          <li class="Montserrat">Base aromatique</li>
+          <li class="Montserrat">Dans une poêle, chauffe l'huile ou le ghee.</li>
+          <li class="Montserrat">
+            Ajoute l'oignon, fais-le revenir jusqu'à ce qu'il soit bien doré.
+          </li>
+          <li class="Montserrat">Ajoute ail et gingembre, cuis 1 minute.</li>
+          <li class="Montserrat">Épices et tomate</li>
+          <li class="Montserrat">Incorpore cumin, coriandre, curcuma, piment.</li>
+          <li class="Montserrat">
+            Ajoute la tomate et laisse cuire jusqu'à obtenir une pâte épaisse.
+          </li>
+          <li class="Montserrat">Assemblage</li>
+          <li class="Montserrat">Verse la purée d'épinards.</li>
+          <li class="Montserrat">Laisse mijoter 5 minutes à feu doux.</li>
+          <li class="Montserrat">Ajoute le paneer et la crème.</li>
+          <li class="Montserrat">Termine avec le garam masala.</li>
+          <li class="Montserrat">Ajuste le sel.</li>
+        </ol>
+      </div>
+      <div class="recette__image">
+        <figure class="recette__figure">
+          <img class="recette__img" src="images/palak-paner.jpg" alt="" />
+          <figcaption class="recette__figcaption">Palak paneer</figcaption>
+        </figure>
+      </div>
+    </article>
+  </section>
+</div>
+
+
+
+    <!-- //////////////////////////////////////////////////////  Galerie (div 5) -->
+    <div>
+      <section id="galerie" class="quatre centre">
+        <h1>Galerie</h1>
+      </section>
+    </div>
+
+    <!-- //////////////////////////////////////////////////////  video (div 6) -->
+    <div>
+      <section id="video" class="cinq centre">
+        <h1>Vidéo</h1>
+      </section>
+    </div>
+
+    <!-- //////////////////////////////////////////////////////  footer -->
+
+    <footer>
+      <div>
+        <a href="#">Accueil</a>
+      </div>
+
+      <div>
+        <strong>Adresse</strong>
+        <span>3800 rue Sherbrooke E</span>
+        <span>Montréal, QC H1X 2A2</span>
+      </div>
+
+      <div>
+        <strong>Liens</strong>
+        <a href="https://limbuscompany.wiki.gg" target="_blank">
+          Wiki du jeu
+        </a>
+      </div>
+
+      <div>
+        <p>Avis de confidentialité</p>
+      </div>
+
+      <div class="icons">
+        <img src="images/social.png" alt="" />
+        <img src="images/youtube.png" alt="" />
+        <img src="images/twitter.png" alt="" />
+        <img src="images/discord.png" alt="" />
+      </div>
+    </footer>
+
+    <!-- Charger le polyfill -->
+    <script src="https://unpkg.com/smoothscroll-polyfill/dist/smoothscroll.min.js"></script>
+
+    <!-- Initialisation après chargement -->
+    <script>
+      window.addEventListener("load", function () {
+        if (typeof smoothscroll !== "undefined" && smoothscroll.polyfill) {
+          smoothscroll.polyfill();
+          console.log("✅ Smooth Scroll polyfill activé");
+        } else {
+          console.warn("⚠️ smoothscroll non chargé");
+        }
+      });
+    </script>
+  </body>
+</html>
